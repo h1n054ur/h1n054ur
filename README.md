@@ -80,8 +80,8 @@ No malware, no unauthorized deployment.
 
 #### `// latest releases`
 <!--LIVE:RELEASES:START-->
-- [**hookforms**](https://github.com/bts-io/hookforms) [`v0.2.1`](https://github.com/bts-io/hookforms/releases/tag/v0.2.1) <sub>15 days ago</sub>
-- [**tubarr**](https://github.com/h1n054ur/tubarr) [`v0.1.1`](https://github.com/h1n054ur/tubarr/releases/tag/v0.1.1) <sub>20 days ago</sub>
+- [**tubarr**](https://github.com/h1n054ur/tubarr) [`v0.1.2`](https://github.com/h1n054ur/tubarr/releases/tag/v0.1.2) <sub>today</sub>
+- [**hookforms**](https://github.com/bts-io/hookforms) [`v0.2.1`](https://github.com/bts-io/hookforms/releases/tag/v0.2.1) <sub>16 days ago</sub>
 - [**0bin-cloudflare**](https://github.com/h1n054ur/0bin-cloudflare) [`v0.2.0`](https://github.com/h1n054ur/0bin-cloudflare/releases/tag/v0.2.0) <sub>2 mo ago</sub>
 <!--LIVE:RELEASES:END-->
 
@@ -90,11 +90,11 @@ No malware, no unauthorized deployment.
 
 #### `// recently pushed`
 <!--LIVE:PUSHED:START-->
-- [**hookforms-cloud**](https://github.com/bts-io/hookforms-cloud) <sub>6 days ago</sub>
-- [**hookforms**](https://github.com/bts-io/hookforms) <sub>6 days ago</sub>
-- [**elm-chat**](https://github.com/h1n054ur/elm-chat) <sub>7 days ago</sub>
-- [**desktop**](https://github.com/h1n054ur/desktop) <sub>7 days ago</sub>
-- [**0bin-cloudflare**](https://github.com/h1n054ur/0bin-cloudflare) <sub>7 days ago</sub>
+- [**tubarr**](https://github.com/h1n054ur/tubarr) <sub>today</sub>
+- [**hookforms-cloud**](https://github.com/bts-io/hookforms-cloud) <sub>7 days ago</sub>
+- [**hookforms**](https://github.com/bts-io/hookforms) <sub>7 days ago</sub>
+- [**elm-chat**](https://github.com/h1n054ur/elm-chat) <sub>8 days ago</sub>
+- [**desktop**](https://github.com/h1n054ur/desktop) <sub>8 days ago</sub>
 <!--LIVE:PUSHED:END-->
 
 </td>
@@ -103,7 +103,7 @@ No malware, no unauthorized deployment.
 
 <p align="center">
 <!--LIVE:STATS:START-->
-<sub>Last 12 months: <b>592</b> contributions · <b>505</b> commits · <b>28</b> PRs · <b>26</b> issues · <b>39</b> public repos. Refreshed 2026-12-03.</sub>
+<sub>Last 12 months: <b>594</b> contributions · <b>506</b> commits · <b>28</b> PRs · <b>27</b> issues · <b>39</b> public repos. Refreshed 2026-12-04.</sub>
 <!--LIVE:STATS:END-->
 </p>
 
