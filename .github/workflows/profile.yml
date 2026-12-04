@@ -8,7 +8,6 @@ on:
     branches: [master]
     paths:
       - .github/workflows/profile.yml
-      - scripts/update_readme.py
 
 permissions:
   contents: write
@@ -56,16 +55,11 @@ jobs:
             profile/snake-dark.svg?palette=github-dark&color_snake=#58a6ff
             profile/snake-light.svg?palette=github-light&color_snake=#0969da
 
-      - name: Live README sections
-        run: python3 scripts/update_readme.py
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile README.md
+          git add profile
           git diff --cached --quiet && exit 0
           git commit -m "chore: refresh profile cards"
           git push
