@@ -9,8 +9,6 @@
   <a href="https://tinyurl.com/ecxpkcdc"><img src="https://tinyurl.com/5upvew82" alt="h1n0 Game" /></a>
 </p>
 
----
-
 <p align="center">
   <img height="180" src="./profile/stats.svg" alt="GitHub Stats"/>
   <img height="180" src="./profile/top-langs.svg" alt="Top Languages"/>
